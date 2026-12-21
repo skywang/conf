@@ -1,6 +1,6 @@
 # Criterion Channel
 DOMAIN-SUFFIX,criterionchannel.com
-DOMAIN,cc.criterion.com
+DOMAIN-SUFFIX,criterion.com
 # Account and subscription
 DOMAIN-SUFFIX,cleeng.com
 # JWX published domain list (shared across sites)
